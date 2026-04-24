@@ -1,0 +1,5 @@
+Line 29: Changed CONFIDENCE_THRESHOLD = 0.95 to 0.70 -> 0.95 was too strict.
+Line 42: Changed tok.isdigit() to tok.isalpha() -> keep normal text.
+Line 66: Changed vec[idx] = 0.0 to 1.0 -> fixed zero vectors.
+Line 118: Changed the (+ to -) in (1.0 - self._hs[t+1]**2) -> fixed tanh derivative.
+Line 214: Changed avg_loss < 0.05 to < 0.005 -> model trained more.
